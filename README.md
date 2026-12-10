@@ -62,13 +62,13 @@
 
 <img align="right" width="35%" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif" />
 
-🎓 &nbsp;B.Tech AI · **Newton School of Technology** `2028`
+🎓 &nbsp;B.Tech CS (AI) · **Newton School of Technology** `2028`
 
-💼 &nbsp;Ex-SWE Intern @ **Thoughtiv** — FastAPI · NLP · Chrome MV3
+💼 &nbsp;Ex-AI/ML Intern @ **Sphere Global** · Ex-SWE Intern @ **Thoughtiv**
 
-🧠 &nbsp;Building with **LLMs, NLP Pipelines, RAG systems**
+🧠 &nbsp;Building **conversational agents, LLM guardrails and RAG systems**
 
-🎯 &nbsp;Targeting **AI/ML & Backend internships** at product-driven startups
+🎯 &nbsp;Targeting **AI/ML & Backend roles** at product-driven companies
 
 📍 &nbsp; Delhi | Hyderabad , India
 
@@ -76,10 +76,15 @@
 
 ## 💼 Experience
 
+**🤖 AI/ML Engineering Intern · Sphere Global** &nbsp;`Jun – Aug 2026` &nbsp;·&nbsp; Remote
+- Built a Python **evaluation platform** for PRISM damage detection with **12 REST endpoints**
+- Cut **false positives by 35%** across 4 YOLO models; dashboard recomputes TP/FP/FN in **<10 ms**
+- Served **4 models concurrently** on CPU-only hardware within **3 GB RAM** at **1.5 s/image**
+- Built **tiled inference** splitting 4K images into 15 overlapping crops to catch small defects
+
 **🏢 Software Engineer Intern · Thoughtiv** &nbsp;`Jun – Oct 2025` &nbsp;·&nbsp; Hyderabad, Hybrid
-- Built full-stack **SEO automation platform** — FastAPI backend + Chrome MV3 extension; cut manual effort **~60%** (25 min → <10 min)
-- Designed **SpaCy NER pipeline** on CPU-only infra, replacing brittle regex across 500+ doc eval set
-- Managed API versioning + staged rollouts — **99.5%+ uptime** across 3 production deployments
+- Built a full-stack **SEO automation platform** with a FastAPI backend and Chrome MV3 extension, cutting task time **by 80%**
+- Replaced brittle keyword matching with a **spaCy NER pipeline**, improving processing efficiency **by 40%** on 500 documents
 
 **🌐 Freelance Web Developer · Independent** &nbsp;`Mar – May 2025` &nbsp;·&nbsp; Remote
 - Delivered 2 production apps in React + Node.js within agreed timelines
